@@ -880,5 +880,38 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/aethergel/plugins/main/bin/AntiAfkKick/latest.zip",
     "DownloadLinkTesting": "",
     "Changelog": ""
+  },
+  {
+    "Author": "UnknownX",
+    "Name": "QoL Bar",
+    "InternalName": "QoLBar",
+    "AssemblyVersion": "2.3.3.10",
+    "TestingAssemblyVersion": "",
+    "Punchline": "Customizable ImGui hotbars",
+    "Description": "A plugin designed to provide a simple, customizable and always available interface for chat commands\\nor other plugins to alleviate the need for using macros and hotbar space to achieve similar results.\\n\\nThe plugin should initially appear as a small box on the bottom center of the game window.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/UnknownX7/QoLBar",
+    "CategoryTags": [
+      "UI",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "DownloadCount": 0,
+    "ImageUrls": [
+      "ABC",
+      "ABC"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/QoLBar/images/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/aethergel/plugins/main/bin/QoLBar/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/aethergel/plugins/main/bin/QoLBar/latest.zip",
+    "DownloadLinkTesting": "",
+    "Changelog": "",
+    "TestingChangelog": ""
   }
 ]

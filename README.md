@@ -39,7 +39,7 @@
 | [Marketbuddy](https://github.com/PunishXIV/Marketbuddy) | 장터 출품 도우미 | 0.2.4.2 | 7.5 | ◯ |
 | [PatMeHonorific](https://github.com/anya-hichu/PatMeHonorific) | 감정표현 횟수 칭호로 표시 | 0.0.7.0 | 7.51 | ◯ |
 | [PriceInsight](https://github.com/Kouzukii/ffxiv-priceinsight) | 마우스 올려 아이템 장터 게시판 가격 확인 | 2.11.5.0 | 7.5 | ◯ |
-| [Questionable](https://github.com/PunishXIV/Questionable) | 퀘스트 도우미 | 15.297.0.2 | 7.51  | △ |
+| [QoLBar](https://github.com/UnknownX7/QoLBar) | 커스텀 메뉴 | 2.3.3.10 | 7.58h  | ✕ |
 | [Saucy](https://github.com/PunishXIV/Saucy) | 골드소서 미니게임 도우미 | 1.5.0.0 | 7.5 | ◯ |
 | [SkipCutscene](https://github.com/KangasZ/SkipCutscene) | '무작위 임무: 주요퀘스트' 컷신 스킵 | 3.0.1.5 | 7.5 | ◯ |
 | [Stylist](https://github.com/NightmareXIV/Stylist) | 장비 매니저 | 1.0.0.15 | 7.51 | ◯ |
